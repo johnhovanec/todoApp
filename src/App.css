@@ -5,8 +5,10 @@
   text-align: left;
 }
 
-.card {
+.task-card {
   padding: 2em;
+  background-color: rgb(89, 90, 89);
+  border-radius: 1rem;
 }
 
 .read-the-docs {
